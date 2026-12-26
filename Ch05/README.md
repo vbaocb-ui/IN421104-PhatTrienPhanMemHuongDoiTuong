@@ -57,3 +57,4 @@ Nếu QR chỉ chứa JSON thuần (`eventId`, `issuedAt`) mà không có chữ 
 ### Nhiệm vụ 5 — Câu hỏi an toàn web (OWASP)
 - **(a) Vì sao JWT đặt ở header `Authorization` ít bị CSRF hơn cookie?** Trình duyệt tự động đính kèm cookie vào mọi yêu cầu cross-site tới domain đích, tạo điều kiện cho tấn công CSRF; ngược lại, header `Authorization: Bearer <token>` phải được mã nguồn JavaScript chủ động đọc và gắn vào yêu cầu, nên trang web độc hại bên ngoài không thể tự động gửi kèm token.
 - **(b) Vì sao `AllowAnyOrigin` kết hợp token là thói quen xấu?** Nếu bật `AllowAnyOrigin`, bất kỳ trang web độc hại nào cũng có thể gửi yêu cầu kèm thông tin xác thực/đọc dữ liệu phản hồi từ API (hoặc kết hợp với lỗ hổng XSS/cấu hình sai để đánh cắp dữ liệu nhạy cảm), phá vỡ ranh giới Same-Origin Policy.
+![alt text](image.png)
